@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Gardens — Spot the Difference</title>
+<meta name="description" content="Twin Gardens: a spot-the-difference game across six hand-drawn geometric gardens. Click every difference before the clock runs out.">
+<meta name="theme-color" content="#17301f">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: #17301f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  canvas {
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Twin Gardens spot the difference game"></canvas>
+<noscript><p style="color:#fff8e7">Twin Gardens needs JavaScript enabled to play.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
